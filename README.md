@@ -1,5 +1,7 @@
 # Tender Submission Checklist
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Generic checklist for a government tender submission — eligibility, documents, EMD/bid security, submission and deadlines — with tick-off, progress % per category, and local save. **Estimate only — verify with your CA / contract.**
 
 ## Run
